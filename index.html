@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VectraFX Client Media Dashboard - Track video production, anime edits, manga animations, and request changes.">
+    <title>VectraFX Client Media & Video Production Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="glass-nav">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                <span class="gradient-tech">Vectra</span><span class="gradient-creative">Studio</span>
+            </a>
+            <div class="user-meta">
+                <span class="user-avatar">👤</span> Client Workspace
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="workspace-container">
+        <div class="workspace-grid">
+            
+            <!-- Left: Project Details & Flow Tracking -->
+            <section class="left-panel">
+                <div class="card glass project-selector">
+                    <span class="tag-status">In Production</span>
+                    <h2>Neo-Tokyo Synthwave AMV</h2>
+                    <p class="meta-info">Order ID: <b>#VFX-9842</b> • Created: May 28, 2026</p>
+                </div>
+
+                <!-- Multi-stage progress tracking -->
+                <div class="card glass progress-card">
+                    <h3>Production Pipeline</h3>
+                    <div class="pipeline">
+                        <div class="step completed" data-step="1">
+                            <div class="step-icon">📤</div>
+                            <div class="step-info">
+                                <h4>Footage Received</h4>
+                                <p>Assets & Music uploaded</p>
+                            </div>
+                        </div>
+                        <div class="step completed" data-step="2">
+                            <div class="step-icon">📋</div>
+                            <div class="step-info">
+                                <h4>Storyboarding</h4>
+                                <p>Sequence timing aligned</p>
+                            </div>
+                        </div>
+                        <div class="step active" data-step="3">
+                            <div class="step-icon">✂️</div>
+                            <div class="step-info">
+                                <h4>Rough Cut</h4>
+                                <p>Editing & Timing Sync (Under Review)</p>
+                            </div>
+                        </div>
+                        <div class="step" data-step="4">
+                            <div class="step-icon">🎨</div>
+                            <div class="step-info">
+                                <h4>Color & Audio</h4>
+                                <p>Grading, SFX, and sound engineering</p>
+                            </div>
+                        </div>
+                        <div class="step" data-step="5">
+                            <div class="step-icon">🚀</div>
+                            <div class="step-info">
+                                <h4>Final Render</h4>
+                                <p>Ready for 4K delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Asset manager mockup -->
+                <div class="card glass assets-card">
+                    <h3>Uploaded Media Assets</h3>
+                    <div class="assets-list">
+                        <div class="asset-item">
+                            <span class="file-icon">🎥</span>
+                            <div class="file-details">
+                                <span class="file-name">raw_action_sequence_1080p.mov</span>
+                                <span class="file-size">342.5 MB • Approved</span>
+                            </div>
+                        </div>
+                        <div class="asset-item">
+                            <span class="file-icon">🎵</span>
+                            <div class="file-details">
+                                <span class="file-name">tokyo_drift_remix.wav</span>
+                                <span class="file-size">42.1 MB • Approved</span>
+                            </div>
+                        </div>
+                        <div class="asset-item">
+                            <span class="file-icon">📄</span>
+                            <div class="file-details">
+                                <span class="file-name">editing_instructions_v2.txt</span>
+                                <span class="file-size">4.2 KB • Processing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right: Video Player & Comments -->
+            <section class="right-panel">
+                <!-- Video player preview mock -->
+                <div class="card glass player-card">
+                    <div class="player-aspect">
+                        <div class="mock-player" id="mockPlayer">
+                            <!-- Overlay controls and graphics -->
+                            <div class="video-overlay" id="playerOverlay">
+                                <div class="play-btn-circle" id="playBtn">▶</div>
+                            </div>
+                            <!-- Live visual filter indicator -->
+                            <div class="video-filter-overlay" id="filterOverlay"></div>
+                            
+                            <div class="timeline-indicator">
+                                <span class="time-label">0:14 / 2:30</span>
+                                <div class="timeline-bar">
+                                    <div class="timeline-progress" style="width: 25%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video adjustments sandbox -->
+                    <div class="player-controls">
+                        <div class="control-group">
+                            <span class="control-label">Aspect Ratio</span>
+                            <div class="aspect-selectors">
+                                <button class="aspect-btn active" data-ratio="16-9">16:9 Landscape</button>
+                                <button class="aspect-btn" data-ratio="9-16">9:16 vertical</button>
+                            </div>
+                        </div>
+                        <div class="control-group">
+                            <span class="control-label">Color Grade Filter</span>
+                            <div class="filter-selectors">
+                                <button class="filter-btn active" data-filter="normal">Normal</button>
+                                <button class="filter-btn" data-filter="synthwave">Teal/Pink</button>
+                                <button class="filter-btn" data-filter="monochrome">Noir</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Client comments / Revisions -->
+                <div class="card glass comment-card">
+                    <h3>Time-coded Revision Comments</h3>
+                    
+                    <div class="comments-body" id="commentsBody">
+                        <div class="comment">
+                            <span class="comment-time">0:08</span>
+                            <div class="comment-content">
+                                <strong>Client:</strong> The bass drop needs a faster zoom transition here.
+                            </div>
+                        </div>
+                        <div class="comment">
+                            <span class="comment-time">0:24</span>
+                            <div class="comment-content">
+                                <strong>Vectra Editor:</strong> Done, speed ramp added to match manga transition.
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="commentForm" class="comment-footer">
+                        <input type="text" id="commentTime" placeholder="0:15" required style="width: 70px; text-align: center;">
+                        <input type="text" id="commentText" placeholder="Request edit at this timestamp..." required style="flex: 1;">
+                        <button type="submit">Add Review</button>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
